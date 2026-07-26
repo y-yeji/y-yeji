@@ -28,7 +28,7 @@
 - PTKOREA에서 글로벌 커머스 플랫폼을 운영하며, 만드는 것만큼이나 사용자가 만족하며 다시 찾도록 운영하는 일에도 흥미를 느꼈습니다.
 - 개발 경험 덕분에 운영·기획 업무에서도 기술적 맥락을 이해하고 소통할 수 있는 것이 저의 강점이라고 생각합니다.
 - 문제가 생기면 원인을 데이터로 확인하고, 반복되지 않도록 기준을 정리하는 과정을 좋아합니다.
-- 
+  
 ![github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
